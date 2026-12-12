@@ -1,0 +1,24 @@
+{
+  "name": "Melto — The Slice of Heaven",
+  "short_name": "Melto",
+  "description": "Hot & fresh pizza, burgers and wraps near Lahore Smart City. Order on WhatsApp.",
+  "id": "/",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#1d1917",
+  "theme_color": "#1d1917",
+  "lang": "en-PK",
+  "categories": ["food", "shopping"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Order on WhatsApp", "short_name": "Order", "url": "/?source=shortcut#menu", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Combo deals", "short_name": "Deals", "url": "/?source=shortcut#deals", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
