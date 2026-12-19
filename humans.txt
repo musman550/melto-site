@@ -1,0 +1,6 @@
+/* Melto */
+Tagline: Fresh out of the oven. Hot, every time.
+Site: Next.js 14 static export, installable PWA
+
+/* Credits */
+Stock footage used only as fallback until the restaurant's own clips are added: Mixkit (https://mixkit.co/), free commercial licence, no attribution required.
