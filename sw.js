@@ -1,5 +1,5 @@
 /* Melto service worker: fast repeat visits + offline fallback. Works at the site root or under a sub-path. Videos are never cached. */
-const V = 'melto-9kGXpW-3NUZdyOKxW5pTD';
+const V = 'melto-3Jy05Cs12lNGKoI7FOhTD';
 const BASE = new URL(self.registration.scope).pathname.replace(/\/$/, '');
 const HOME = BASE + '/';
 const CORE = [HOME, BASE + '/manifest.webmanifest', BASE + '/icons/icon-192.png', BASE + '/og.jpg'];

@@ -18,7 +18,7 @@
 - 10 combo deals: from Rs 850 to Rs 3150
 
 ## Website
-- https://musman550.github.io/melto-site/
+- https://musman550.github.io/melto-site/melto-site/
 
 ## Pages
 - About us: /about/
