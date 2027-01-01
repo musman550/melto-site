@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://musman550.github.io/melto-site/melto-site/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://musman550.github.io/melto-site/melto-site/about/</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://musman550.github.io/melto-site/melto-site/contact/</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://musman550.github.io/melto-site/melto-site/privacy/</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://musman550.github.io/melto-site/melto-site/terms/</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://musman550.github.io/melto-site/melto-site/refund-policy/</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://musman550.github.io/melto-site/melto-site/delivery-policy/</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://musman550.github.io/melto-site/melto-site/disclaimer/</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://musman550.github.io/melto-site/melto-site/referral-terms/</loc><lastmod>2026-12-31</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://musman550.github.io/melto-site/melto-site/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://musman550.github.io/melto-site/melto-site/about/</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://musman550.github.io/melto-site/melto-site/contact/</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://musman550.github.io/melto-site/melto-site/help/</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://musman550.github.io/melto-site/melto-site/menu-board/</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://musman550.github.io/melto-site/melto-site/privacy/</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://musman550.github.io/melto-site/melto-site/terms/</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://musman550.github.io/melto-site/melto-site/refund-policy/</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://musman550.github.io/melto-site/melto-site/delivery-policy/</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://musman550.github.io/melto-site/melto-site/disclaimer/</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://musman550.github.io/melto-site/melto-site/referral-terms/</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
